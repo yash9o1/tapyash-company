@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tapesh | Coming Soon</title>
+
+<!-- GOOGLE FONTS -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+/* =================================
+   GLOBAL SETTINGS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    overflow-x: hidden;
+    background: #69B6E8;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* =================================
+   LANDING PAGE
+================================= */
+
+.landing-page {
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+
+    position: relative;
+    overflow: clip;
+    isolation: isolate;
+}
+
+/* =================================
+   MILK SPLASH BACKGROUND IMAGE
+================================= */
+
+.background {
+    position: absolute;
+    inset: 0;
+
+    z-index: -2;
+
+    background-image: url("./Fresh Milk Splash on Blue Gradient.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    animation: backgroundMotion 18s ease-in-out infinite alternate;
+}
+
+@keyframes backgroundMotion {
+
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.025);
+    }
+
+}
+
+/* =================================
+   LIGHT OVERLAY
+================================= */
+
+.light-overlay {
+    position: absolute;
+    inset: 0;
+
+    z-index: -1;
+
+    pointer-events: none;
+
+    background: radial-gradient(
+        ellipse at 50% 35%,
+        transparent 45%,
+        rgba(255,255,255,0.07) 100%
+    );
+}
+
+/* =================================
+   MAIN CONTENT
+================================= */
+
+.content {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    padding: clamp(18px, 4vh, 40px) 20px;
+}
+
+/* =================================
+   TAPESH LOGO
+================================= */
+
+.logo {
+    width: clamp(105px, 13.3vw, 189px);
+
+    height: auto;
+
+    object-fit: contain;
+
+    margin-bottom: 16px;
+}
+
+/* =================================
+   COMPANY NAME
+================================= */
+
+.company-name {
+    width: min(850px, 100%);
+
+    font-family: 'Poppins', sans-serif;
+
+    color: #0864B9;
+
+    font-size: clamp(20.4px, 2.4vw, 32.4px);
+
+    font-weight: 800;
+
+    letter-spacing: -0.5px;
+    line-height: 1.2;
+
+    margin-bottom: clamp(12px, 2.4vh, 22px);
+}
+
+/* =================================
+   BRAND HEADING
+================================= */
+
+.brand-heading {
+    font-family: 'Poppins', sans-serif;
+
+    color: #0864B9;
+
+    font-size: clamp(23.2px, 2.56vw, 36px);
+
+    font-weight: 600;
+
+    letter-spacing: -1.5px;
+
+    margin-bottom: 8px;
+}
+
+/* =================================
+   LAUNCHING
+================================= */
+
+.launching {
+    font-family: 'Fredoka', sans-serif;
+
+    color: #0864B9;
+
+    font-size: clamp(64px, 8vw, 116px);
+
+    font-weight: 600;
+
+    line-height: 1.05;
+
+    letter-spacing: -3px;
+}
+
+/* =================================
+   VERY SOON
+================================= */
+
+.very-soon {
+    position: relative;
+
+    font-family: 'Fredoka', sans-serif;
+
+    color: #2389D0;
+
+    font-size: clamp(52px, 6.8vw, 92px);
+
+    font-weight: 600;
+
+    line-height: 1.15;
+
+    letter-spacing: -2px;
+
+    margin-top: 12px;
+}
+
+/* =================================
+   HAND-DRAWN UNDERLINE
+================================= */
+
+.very-soon::after {
+    content: "";
+
+    position: absolute;
+
+    width: 48%;
+    height: 9px;
+
+    left: 50%;
+    bottom: -8px;
+
+    transform: translateX(-50%) rotate(-2deg);
+
+    border-top: 6px solid #167BC1;
+
+    border-radius: 50%;
+}
+
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 600px) {
+
+    .background {
+        background-position: center;
+    }
+
+    .content {
+        padding: 20px 14px;
+    }
+
+    .logo {
+        width: clamp(90px, 31vw, 123px);
+        margin-bottom: 16px;
+    }
+
+    .company-name {
+        font-size: clamp(14.3px, 5.3625vw, 17.16px);
+        margin-bottom: 12px;
+    }
+
+    .brand-heading {
+        font-size: clamp(18px, 6.5vw, 20.8px);
+        letter-spacing: -1px;
+    }
+
+    .launching {
+        font-size: clamp(42px, 15vw, 54.4px);
+        letter-spacing: -2px;
+    }
+
+    .very-soon {
+        font-size: clamp(38px, 12.5vw, 46.4px);
+        letter-spacing: -1px;
+    }
+
+}
+
+/* =================================
+   REDUCED MOTION
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .background {
+        animation: none;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<main class="landing-page">
+
+    <!-- YOUR NEW MILK SPLASH BACKGROUND -->
+
+    <div class="background"></div>
+
+    <div class="light-overlay"></div>
+
+    <!-- MAIN WEBSITE CONTENT -->
+
+    <section class="content">
+
+        <!-- ORIGINAL SVG LOGO -->
+
+        <img
+            src="./logo.svg"
+            alt="Tapesh Official Logo"
+            class="logo"
+        >
+
+        <!-- COMPANY NAME -->
+
+        <div class="company-name">
+            Tapyash Milk Products Pvt. Ltd.
+        </div>
+
+        <!-- BRAND HEADING -->
+
+        <h2 class="brand-heading">
+            Our New Dairy Brand
+        </h2>
+
+        <!-- LAUNCHING -->
+
+        <h1 class="launching">
+            Launching
+        </h1>
+
+        <!-- VERY SOON -->
+
+        <h1 class="very-soon">
+            Very Soon
+        </h1>
+
+    </section>
+
+</main>
+
+</body>
+</html>
